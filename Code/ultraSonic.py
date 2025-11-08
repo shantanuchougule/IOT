@@ -39,7 +39,7 @@ def measure_distance():
     # Time difference between start and arrival
     time_elapsed = stop_time - start_time
     # Multiply with the sonic speed (34300 cm/s) and divide by 2 (there and back)
-    distance = (time_elapsed * 34300) / 2
+    distance = (time_elapsed * 32300) / 2
 
     return distance
 
